@@ -684,5 +684,14 @@
       "AI 开发工具"
     ],
     "summary": "帮你快速搭建和复现谷歌大模型演示效果的工具集"
+  },
+  "Hy4ri/hermes-mobile": {
+    "name": "hermes-mobile",
+    "full_name": "Hy4ri/hermes-mobile",
+    "html_url": "https://github.com/Hy4ri/hermes-mobile",
+    "categories": [
+      "AI Agent 与工具"
+    ],
+    "summary": "在安卓手机上使用你的 Hermes 智能助手"
   }
 }
