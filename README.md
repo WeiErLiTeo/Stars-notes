@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **76** 个项目
+> 自动同步于 GitHub Actions · 共收录 **77** 个项目
 
 ### 快速导航
 
@@ -21,7 +21,7 @@
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
 [AI 开发工具 (5)](#cat-24) &emsp;·&emsp; [数据采集工具 (1)](#cat-25)<br><br>
-[越狱资源合集 (1)](#cat-26)
+[越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)
 
 ---
 
@@ -246,6 +246,12 @@
 ## 越狱资源合集
 
 - [**jailbreaks**](https://github.com/togg53192-cmd/jailbreaks) — 整理并汇总了各种设备或系统的越狱相关资源
+
+<span id="cat-27"></span>
+
+## 系统模拟器
+
+- [**LightTouch**](https://github.com/blake-lucas/LightTouch) — 在电脑或安卓手机上模拟运行经典老版苹果系统
 
 ---
 

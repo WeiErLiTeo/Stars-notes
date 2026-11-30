@@ -693,5 +693,14 @@
       "AI Agent 与工具"
     ],
     "summary": "在安卓手机上使用你的 Hermes 智能助手"
+  },
+  "blake-lucas/LightTouch": {
+    "name": "LightTouch",
+    "full_name": "blake-lucas/LightTouch",
+    "html_url": "https://github.com/blake-lucas/LightTouch",
+    "categories": [
+      "系统模拟器"
+    ],
+    "summary": "在电脑或安卓手机上模拟运行经典老版苹果系统"
   }
 }
