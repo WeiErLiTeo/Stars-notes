@@ -451,15 +451,6 @@
     ],
     "summary": "在电脑桌面实时显示各类 AI 额度与订阅使用量"
   },
-  "werdio325-png/antigravity-android": {
-    "name": "antigravity-android",
-    "full_name": "werdio325-png/antigravity-android",
-    "html_url": "https://github.com/werdio325-png/antigravity-android",
-    "categories": [
-      "移动开发工具"
-    ],
-    "summary": "在安卓手机上运行悬浮窗与自动化软件的工具"
-  },
   "nokryong/mobile-codex": {
     "name": "mobile-codex",
     "full_name": "nokryong/mobile-codex",
@@ -468,15 +459,6 @@
       "第三方 App"
     ],
     "summary": "无需电脑即可在手机上直接使用的智能助手客户端"
-  },
-  "Leostrange/Leostryx": {
-    "name": "Leostryx",
-    "full_name": "Leostrange/Leostryx",
-    "html_url": "https://github.com/Leostrange/Leostryx",
-    "categories": [
-      "第三方 App"
-    ],
-    "summary": "一款自带多种主题和工具的手机端AI聊天软件"
   },
   "HappyRespawnanchor/Apple-Music-Chinese-Lyrics-Script": {
     "name": "Apple-Music-Chinese-Lyrics-Script",
@@ -702,5 +684,23 @@
       "系统模拟器"
     ],
     "summary": "在电脑或安卓手机上模拟运行经典老版苹果系统"
+  },
+  "gfydfhcf/wechat-ilink-muse-bridge": {
+    "name": "wechat-ilink-muse-bridge",
+    "full_name": "gfydfhcf/wechat-ilink-muse-bridge",
+    "html_url": "https://github.com/gfydfhcf/wechat-ilink-muse-bridge",
+    "categories": [
+      "微信功能增强"
+    ],
+    "summary": "通过技术手段将Meta的AI助手接入微信，实现自动回复与消息管理。"
+  },
+  "seekstars306/muse-launcher": {
+    "name": "muse-launcher",
+    "full_name": "seekstars306/muse-launcher",
+    "html_url": "https://github.com/seekstars306/muse-launcher",
+    "categories": [
+      "第三方 App"
+    ],
+    "summary": "安卓手机上多开并隔离Muse账号的启动器"
   }
 }

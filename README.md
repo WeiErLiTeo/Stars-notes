@@ -16,12 +16,13 @@
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (7)](#cat-11)<br><br>
 [浏览器扩展 (5)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
-[移动开发工具 (5)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (2)](#cat-17)<br><br>
+[移动开发工具 (4)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (2)](#cat-17)<br><br>
 [在线游戏与模拟器 (1)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
 [AI 开发工具 (5)](#cat-24) &emsp;·&emsp; [数据采集工具 (1)](#cat-25)<br><br>
-[越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)
+[越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
+[微信功能增强 (1)](#cat-28)
 
 ---
 
@@ -48,7 +49,7 @@
 - [**PiliPlus**](https://github.com/bggRGjQaUbCoE/PiliPlus) — 第三方跨平台 B 站客户端，轻巧纯净
 - [**md3Music**](https://github.com/zzyoxml/md3Music) — 基于酷狗概念版的第三方极简音乐播放器
 - [**mobile-codex**](https://github.com/nokryong/mobile-codex) — 无需电脑即可在手机上直接使用的智能助手客户端
-- [**Leostryx**](https://github.com/Leostrange/Leostryx) — 一款自带多种主题和工具的手机端AI聊天软件
+- [**muse-launcher**](https://github.com/seekstars306/muse-launcher) — 安卓手机上多开并隔离Muse账号的启动器
 
 <span id="cat-2"></span>
 
@@ -178,7 +179,6 @@
 - [**termux-flutter**](https://github.com/Leonisaurov/termux-flutter) — 让你直接在安卓手机上开发和打包应用
 - [**frontendcli**](https://github.com/adamikoo/frontendcli) — 一款让你在安卓手机上写代码的移动端开发工具
 - [**flutter-termux**](https://github.com/termuxvoid/flutter-termux) — 让你能在手机终端里直接进行开发与构建
-- [**antigravity-android**](https://github.com/werdio325-png/antigravity-android) — 在安卓手机上运行悬浮窗与自动化软件的工具
 - [**XGoogle**](https://github.com/Leekin2/XGoogle) — 该项目已迁移至新仓库，不再在此更新。
 
 <span id="cat-17"></span>
@@ -252,6 +252,12 @@
 ## 系统模拟器
 
 - [**LightTouch**](https://github.com/blake-lucas/LightTouch) — 在电脑或安卓手机上模拟运行经典老版苹果系统
+
+<span id="cat-28"></span>
+
+## 微信功能增强
+
+- [**wechat-ilink-muse-bridge**](https://github.com/gfydfhcf/wechat-ilink-muse-bridge) — 通过技术手段将Meta的AI助手接入微信，实现自动回复与消息管理。
 
 ---
 
