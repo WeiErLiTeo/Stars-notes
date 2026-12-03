@@ -4,11 +4,11 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **77** 个项目
+> 自动同步于 GitHub Actions · 共收录 **78** 个项目
 
 ### 快速导航
 
-[电脑实用神器 (7)](#cat-0) &emsp;·&emsp; [第三方 App (8)](#cat-1)<br><br>
+[电脑实用神器 (7)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
 [iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (7)](#cat-3)<br><br>
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
 [XP 模块 (2)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (9)](#cat-7)<br><br>
@@ -50,6 +50,7 @@
 - [**md3Music**](https://github.com/zzyoxml/md3Music) — 基于酷狗概念版的第三方极简音乐播放器
 - [**mobile-codex**](https://github.com/nokryong/mobile-codex) — 无需电脑即可在手机上直接使用的智能助手客户端
 - [**muse-launcher**](https://github.com/seekstars306/muse-launcher) — 安卓手机上多开并隔离Muse账号的启动器
+- [**starling**](https://github.com/starling-client/starling) — 这是我的世界游戏安卓移植版客户端，支持触控和模组。
 
 <span id="cat-2"></span>
 
