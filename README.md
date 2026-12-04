@@ -4,14 +4,14 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **82** 个项目
+> 自动同步于 GitHub Actions · 共收录 **85** 个项目
 
 ### 快速导航
 
 [电脑实用神器 (7)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
 [iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (7)](#cat-3)<br><br>
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
-[XP 模块 (2)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (9)](#cat-7)<br><br>
+[XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (9)](#cat-7)<br><br>
 [福利与自动签到 (2)](#cat-8) &emsp;·&emsp; [壁纸与媒体提取 (3)](#cat-9)<br><br>
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (7)](#cat-11)<br><br>
 [浏览器扩展 (5)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
@@ -23,7 +23,7 @@
 [AI 开发工具 (6)](#cat-24) &emsp;·&emsp; [数据采集工具 (1)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
 [微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
-[刷机与系统修补 (1)](#cat-30)
+[刷机与系统修补 (1)](#cat-30) &emsp;·&emsp; [系统底层增强 (2)](#cat-31)
 
 ---
 
@@ -95,6 +95,7 @@
 
 - [**one.dot.rex**](https://github.com/Xposed-Modules-Repo/one.dot.rex) — 针对 Twitter / X 客户端的 Xposed 净化与功能增强模块
 - [**arirang**](https://github.com/dddqmmx/arirang) — 限制应用隐私访问与敏感设备指纹追踪的 XP 模块
+- [**LuckyTool**](https://github.com/luckyzyx/LuckyTool) — 免费为OPPO手机系统扩展实用功能的插件
 
 <span id="cat-7"></span>
 
@@ -274,6 +275,13 @@
 ## 刷机与系统修补
 
 - [**ghostlock-pju110-4.19-ksu**](https://github.com/awjdxcy/ghostlock-pju110-4.19-ksu) — 针对特定型号手机的一键获取根权限工具
+
+<span id="cat-31"></span>
+
+## 系统底层增强
+
+- [**OnyxZygisk**](https://github.com/OnyxZygisk/OnyxZygisk) — 通过底层注入技术，为安卓手机提供强大的系统功能扩展与模块管理支持。
+- [**LSPosed**](https://github.com/LSPosed/LSPosed) — 安卓手机系统底层增强和插件运行框架
 
 ---
 

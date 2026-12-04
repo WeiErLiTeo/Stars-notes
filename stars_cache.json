@@ -747,5 +747,32 @@
       "刷机与系统修补"
     ],
     "summary": "针对特定型号手机的一键获取根权限工具"
+  },
+  "OnyxZygisk/OnyxZygisk": {
+    "name": "OnyxZygisk",
+    "full_name": "OnyxZygisk/OnyxZygisk",
+    "html_url": "https://github.com/OnyxZygisk/OnyxZygisk",
+    "categories": [
+      "系统底层增强"
+    ],
+    "summary": "通过底层注入技术，为安卓手机提供强大的系统功能扩展与模块管理支持。"
+  },
+  "LSPosed/LSPosed": {
+    "name": "LSPosed",
+    "full_name": "LSPosed/LSPosed",
+    "html_url": "https://github.com/LSPosed/LSPosed",
+    "categories": [
+      "系统底层增强"
+    ],
+    "summary": "安卓手机系统底层增强和插件运行框架"
+  },
+  "luckyzyx/LuckyTool": {
+    "name": "LuckyTool",
+    "full_name": "luckyzyx/LuckyTool",
+    "html_url": "https://github.com/luckyzyx/LuckyTool",
+    "categories": [
+      "XP 模块"
+    ],
+    "summary": "免费为OPPO手机系统扩展实用功能的插件"
   }
 }
