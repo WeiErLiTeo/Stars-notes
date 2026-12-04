@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **78** 个项目
+> 自动同步于 GitHub Actions · 共收录 **82** 个项目
 
 ### 快速导航
 
@@ -17,12 +17,13 @@
 [浏览器扩展 (5)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
 [移动开发工具 (4)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (2)](#cat-17)<br><br>
-[在线游戏与模拟器 (1)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
+[在线游戏与模拟器 (2)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
-[AI 开发工具 (5)](#cat-24) &emsp;·&emsp; [数据采集工具 (1)](#cat-25)<br><br>
+[AI 开发工具 (6)](#cat-24) &emsp;·&emsp; [数据采集工具 (1)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
-[微信功能增强 (1)](#cat-28)
+[微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
+[刷机与系统修补 (1)](#cat-30)
 
 ---
 
@@ -194,6 +195,7 @@
 ## 在线游戏与模拟器
 
 - [**fcgame**](https://github.com/lucaszhongsj/fcgame) — 能在手机和电脑上在线玩的红白机游戏模拟器
+- [**haruko-waits**](https://github.com/deqwreew-oss/haruko-waits) — 网页版3D第一人称动漫心理冒险游戏，支持双语配音。
 
 <span id="cat-19"></span>
 
@@ -235,6 +237,7 @@
 - [**antigravity-claude-proxy**](https://github.com/badrisnarayanan/antigravity-claude-proxy) — 转接特定平台AI模型给编程工具使用的代理
 - [**agy-context-dashboard**](https://github.com/wycocoyu/agy-context-dashboard) — 查看AI工具额度和用量并汉化界面的插件
 - [**demolab**](https://github.com/google-gemini/demolab) — 帮你快速搭建和复现谷歌大模型演示效果的工具集
+- [**AIStudio2API**](https://github.com/Mag1cFall/AIStudio2API) — 将谷歌AI平台网页端转换成通用的标准AI接口
 
 <span id="cat-25"></span>
 
@@ -259,6 +262,18 @@
 ## 微信功能增强
 
 - [**wechat-ilink-muse-bridge**](https://github.com/gfydfhcf/wechat-ilink-muse-bridge) — 通过技术手段将Meta的AI助手接入微信，实现自动回复与消息管理。
+
+<span id="cat-29"></span>
+
+## 漏洞利用工具
+
+- [**GhostLock-MatePad11**](https://github.com/natsuu233/GhostLock-MatePad11) — 针对华为MatePad 11平板的系统安全漏洞利用工具
+
+<span id="cat-30"></span>
+
+## 刷机与系统修补
+
+- [**ghostlock-pju110-4.19-ksu**](https://github.com/awjdxcy/ghostlock-pju110-4.19-ksu) — 针对特定型号手机的一键获取根权限工具
 
 ---
 

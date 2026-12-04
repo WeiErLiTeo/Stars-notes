@@ -711,5 +711,41 @@
       "第三方 App"
     ],
     "summary": "这是我的世界游戏安卓移植版客户端，支持触控和模组。"
+  },
+  "deqwreew-oss/haruko-waits": {
+    "name": "haruko-waits",
+    "full_name": "deqwreew-oss/haruko-waits",
+    "html_url": "https://github.com/deqwreew-oss/haruko-waits",
+    "categories": [
+      "在线游戏与模拟器"
+    ],
+    "summary": "网页版3D第一人称动漫心理冒险游戏，支持双语配音。"
+  },
+  "Mag1cFall/AIStudio2API": {
+    "name": "AIStudio2API",
+    "full_name": "Mag1cFall/AIStudio2API",
+    "html_url": "https://github.com/Mag1cFall/AIStudio2API",
+    "categories": [
+      "AI 开发工具"
+    ],
+    "summary": "将谷歌AI平台网页端转换成通用的标准AI接口"
+  },
+  "natsuu233/GhostLock-MatePad11": {
+    "name": "GhostLock-MatePad11",
+    "full_name": "natsuu233/GhostLock-MatePad11",
+    "html_url": "https://github.com/natsuu233/GhostLock-MatePad11",
+    "categories": [
+      "漏洞利用工具"
+    ],
+    "summary": "针对华为MatePad 11平板的系统安全漏洞利用工具"
+  },
+  "awjdxcy/ghostlock-pju110-4.19-ksu": {
+    "name": "ghostlock-pju110-4.19-ksu",
+    "full_name": "awjdxcy/ghostlock-pju110-4.19-ksu",
+    "html_url": "https://github.com/awjdxcy/ghostlock-pju110-4.19-ksu",
+    "categories": [
+      "刷机与系统修补"
+    ],
+    "summary": "针对特定型号手机的一键获取根权限工具"
   }
 }
