@@ -774,5 +774,32 @@
       "XP 模块"
     ],
     "summary": "免费为OPPO手机系统扩展实用功能的插件"
+  },
+  "LIghtJUNction/coolapk-cli": {
+    "name": "coolapk-cli",
+    "full_name": "LIghtJUNction/coolapk-cli",
+    "html_url": "https://github.com/LIghtJUNction/coolapk-cli",
+    "categories": [
+      "数据采集工具"
+    ],
+    "summary": "用命令行浏览酷安内容并支持发布动态"
+  },
+  "xunianooo/All-in": {
+    "name": "All-in",
+    "full_name": "xunianooo/All-in",
+    "html_url": "https://github.com/xunianooo/All-in",
+    "categories": [
+      "接口网关工具"
+    ],
+    "summary": "在手机上统一管理和转发各类软件接口的工具"
+  },
+  "yingluom/BilibiliSponsorBlock": {
+    "name": "BilibiliSponsorBlock",
+    "full_name": "yingluom/BilibiliSponsorBlock",
+    "html_url": "https://github.com/yingluom/BilibiliSponsorBlock",
+    "categories": [
+      "浏览器扩展"
+    ],
+    "summary": "自动跳过哔哩哔哩视频中的广告和赞助片段"
   }
 }

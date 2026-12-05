@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **85** 个项目
+> 自动同步于 GitHub Actions · 共收录 **88** 个项目
 
 ### 快速导航
 
@@ -14,16 +14,17 @@
 [XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (9)](#cat-7)<br><br>
 [福利与自动签到 (2)](#cat-8) &emsp;·&emsp; [壁纸与媒体提取 (3)](#cat-9)<br><br>
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (7)](#cat-11)<br><br>
-[浏览器扩展 (5)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
+[浏览器扩展 (6)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
 [移动开发工具 (4)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (2)](#cat-17)<br><br>
 [在线游戏与模拟器 (2)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
-[AI 开发工具 (6)](#cat-24) &emsp;·&emsp; [数据采集工具 (1)](#cat-25)<br><br>
+[AI 开发工具 (6)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
 [微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
-[刷机与系统修补 (1)](#cat-30) &emsp;·&emsp; [系统底层增强 (2)](#cat-31)
+[刷机与系统修补 (1)](#cat-30) &emsp;·&emsp; [系统底层增强 (2)](#cat-31)<br><br>
+[接口网关工具 (1)](#cat-32)
 
 ---
 
@@ -155,6 +156,7 @@
 - [**voyager**](https://github.com/voyager-crew/voyager) — 支持各类网页端大模型的提示词管理与增强侧边栏
 - [**gemini-watermark-remover**](https://github.com/GargantuaX/gemini-watermark-remover) — 纯前端本地无损移除 Gemini 图像与视频隐形水印
 - [**Apple-Music-Chinese-Lyrics-Script**](https://github.com/HappyRespawnanchor/Apple-Music-Chinese-Lyrics-Script) — 让网页版苹果音乐强制显示中文歌词翻译
+- [**BilibiliSponsorBlock**](https://github.com/yingluom/BilibiliSponsorBlock) — 自动跳过哔哩哔哩视频中的广告和赞助片段
 
 <span id="cat-13"></span>
 
@@ -245,6 +247,7 @@
 ## 数据采集工具
 
 - [**xianyu_spider**](https://github.com/superboyyy/xianyu_spider) — 自动搜索闲鱼商品并剔除重复信息的接口工具
+- [**coolapk-cli**](https://github.com/LIghtJUNction/coolapk-cli) — 用命令行浏览酷安内容并支持发布动态
 
 <span id="cat-26"></span>
 
@@ -282,6 +285,12 @@
 
 - [**OnyxZygisk**](https://github.com/OnyxZygisk/OnyxZygisk) — 通过底层注入技术，为安卓手机提供强大的系统功能扩展与模块管理支持。
 - [**LSPosed**](https://github.com/LSPosed/LSPosed) — 安卓手机系统底层增强和插件运行框架
+
+<span id="cat-32"></span>
+
+## 接口网关工具
+
+- [**All-in**](https://github.com/xunianooo/All-in) — 在手机上统一管理和转发各类软件接口的工具
 
 ---
 
