@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **90** 个项目
+> 自动同步于 GitHub Actions · 共收录 **91** 个项目
 
 ### 快速导航
 
@@ -24,7 +24,7 @@
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
 [微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
 [刷机与系统修补 (1)](#cat-30) &emsp;·&emsp; [系统底层增强 (2)](#cat-31)<br><br>
-[接口网关工具 (1)](#cat-32)
+[接口网关工具 (2)](#cat-32)
 
 ---
 
@@ -293,6 +293,7 @@
 ## 接口网关工具
 
 - [**All-in**](https://github.com/xunianooo/All-in) — 在手机上统一管理和转发各类软件接口的工具
+- [**GGGateway**](https://github.com/GoldenglowMeow/GGGateway) — 在手机上本地转接谷歌AI服务的工具
 
 ---
 

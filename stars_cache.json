@@ -819,5 +819,14 @@
       "AI Agent 与工具"
     ],
     "summary": "帮AI便捷连接并控制电脑桌面操作的配置工具"
+  },
+  "GoldenglowMeow/GGGateway": {
+    "name": "GGGateway",
+    "full_name": "GoldenglowMeow/GGGateway",
+    "html_url": "https://github.com/GoldenglowMeow/GGGateway",
+    "categories": [
+      "接口网关工具"
+    ],
+    "summary": "在手机上本地转接谷歌AI服务的工具"
   }
 }
