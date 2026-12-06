@@ -4,14 +4,14 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **88** 个项目
+> 自动同步于 GitHub Actions · 共收录 **90** 个项目
 
 ### 快速导航
 
 [电脑实用神器 (7)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
-[iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (7)](#cat-3)<br><br>
+[iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (8)](#cat-3)<br><br>
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
-[XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (9)](#cat-7)<br><br>
+[XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (10)](#cat-7)<br><br>
 [福利与自动签到 (2)](#cat-8) &emsp;·&emsp; [壁纸与媒体提取 (3)](#cat-9)<br><br>
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (7)](#cat-11)<br><br>
 [浏览器扩展 (6)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
@@ -74,6 +74,7 @@
 - [**casa-serra**](https://github.com/Sam1983Aing/casa-serra) — 随着页面滚动将平面的户型图逐渐展示为立体的房屋。
 - [**weft**](https://github.com/JDhruv14/weft) — 将图像或视频重构为随鼠标交互的彩色条纹动效
 - [**rolodex-testimonials**](https://github.com/madebysourasith-sudo/rolodex-testimonials) — 基于三维技术的复古旋转卡片式客户评价展示组件
+- [**liquid-glass**](https://github.com/bilalgursen/liquid-glass) — 带有液态玻璃折射和弹性动画的网页控件库
 
 <span id="cat-4"></span>
 
@@ -111,6 +112,7 @@
 - [**carla**](https://github.com/k3nnethfrancis/carla) — 用于开发 AI 人设角色的终端对话与训练工具
 - [**ai-usage-dashboard**](https://github.com/hopechen067/ai-usage-dashboard) — 在电脑桌面实时显示各类 AI 额度与订阅使用量
 - [**hermes-mobile**](https://github.com/Hy4ri/hermes-mobile) — 在安卓手机上使用你的 Hermes 智能助手
+- [**gemini-desktop-commander-mcp**](https://github.com/kuraneko1/gemini-desktop-commander-mcp) — 帮AI便捷连接并控制电脑桌面操作的配置工具
 
 <span id="cat-8"></span>
 

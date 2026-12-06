@@ -801,5 +801,23 @@
       "浏览器扩展"
     ],
     "summary": "自动跳过哔哩哔哩视频中的广告和赞助片段"
+  },
+  "bilalgursen/liquid-glass": {
+    "name": "liquid-glass",
+    "full_name": "bilalgursen/liquid-glass",
+    "html_url": "https://github.com/bilalgursen/liquid-glass",
+    "categories": [
+      "前端 UI 与动效"
+    ],
+    "summary": "带有液态玻璃折射和弹性动画的网页控件库"
+  },
+  "kuraneko1/gemini-desktop-commander-mcp": {
+    "name": "gemini-desktop-commander-mcp",
+    "full_name": "kuraneko1/gemini-desktop-commander-mcp",
+    "html_url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+    "categories": [
+      "AI Agent 与工具"
+    ],
+    "summary": "帮AI便捷连接并控制电脑桌面操作的配置工具"
   }
 }
