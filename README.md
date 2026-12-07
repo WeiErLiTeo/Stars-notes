@@ -4,11 +4,11 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **91** 个项目
+> 自动同步于 GitHub Actions · 共收录 **92** 个项目
 
 ### 快速导航
 
-[电脑实用神器 (7)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
+[电脑实用神器 (8)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
 [iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (8)](#cat-3)<br><br>
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
 [XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (10)](#cat-7)<br><br>
@@ -39,6 +39,7 @@
 - [**TrendRadar**](https://github.com/sansan0/TrendRadar) — 多平台热搜与舆情监控推送工具
 - [**WallpaperEngineWorkshopDownloader**](https://github.com/SteamAutoCracks/WallpaperEngineWorkshopDownloader) — 免 Steam 客户端直接下载小红车创意工坊壁纸
 - [**repkg**](https://github.com/notscuffed/repkg) — Wallpaper Engine 的 PKG 提取与 TEX 图片解包转换器
+- [**HEU_KMS_Activator**](https://github.com/zbezj/HEU_KMS_Activator) — 一键激活微软Windows系统和Office办公软件的实用工具
 
 <span id="cat-1"></span>
 
