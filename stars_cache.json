@@ -846,5 +846,14 @@
       "游戏辅助与增强"
     ],
     "summary": "在线播放所有侠盗猎车手电台音乐的娱乐播放器"
+  },
+  "Javis603/token-monitor": {
+    "name": "token-monitor",
+    "full_name": "Javis603/token-monitor",
+    "html_url": "https://github.com/Javis603/token-monitor",
+    "categories": [
+      "AI 开发工具"
+    ],
+    "summary": "监控各类编程工具消耗的 AI 额度与费用"
   }
 }

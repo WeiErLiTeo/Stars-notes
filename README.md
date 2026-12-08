@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **93** 个项目
+> 自动同步于 GitHub Actions · 共收录 **94** 个项目
 
 ### 快速导航
 
@@ -20,7 +20,7 @@
 [在线游戏与模拟器 (2)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
-[AI 开发工具 (6)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
+[AI 开发工具 (7)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
 [微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
 [刷机与系统修补 (1)](#cat-30) &emsp;·&emsp; [系统底层增强 (2)](#cat-31)<br><br>
@@ -245,6 +245,7 @@
 - [**agy-context-dashboard**](https://github.com/wycocoyu/agy-context-dashboard) — 查看AI工具额度和用量并汉化界面的插件
 - [**demolab**](https://github.com/google-gemini/demolab) — 帮你快速搭建和复现谷歌大模型演示效果的工具集
 - [**AIStudio2API**](https://github.com/Mag1cFall/AIStudio2API) — 将谷歌AI平台网页端转换成通用的标准AI接口
+- [**token-monitor**](https://github.com/Javis603/token-monitor) — 监控各类编程工具消耗的 AI 额度与费用
 
 <span id="cat-25"></span>
 
