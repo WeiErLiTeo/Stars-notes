@@ -837,5 +837,14 @@
       "电脑实用神器"
     ],
     "summary": "一键激活微软Windows系统和Office办公软件的实用工具"
+  },
+  "ShrikarT/gta-radio-player": {
+    "name": "gta-radio-player",
+    "full_name": "ShrikarT/gta-radio-player",
+    "html_url": "https://github.com/ShrikarT/gta-radio-player",
+    "categories": [
+      "游戏辅助与增强"
+    ],
+    "summary": "在线播放所有侠盗猎车手电台音乐的娱乐播放器"
   }
 }

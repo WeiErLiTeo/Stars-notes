@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **92** 个项目
+> 自动同步于 GitHub Actions · 共收录 **93** 个项目
 
 ### 快速导航
 
@@ -16,7 +16,7 @@
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (7)](#cat-11)<br><br>
 [浏览器扩展 (6)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
-[移动开发工具 (4)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (2)](#cat-17)<br><br>
+[移动开发工具 (4)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (3)](#cat-17)<br><br>
 [在线游戏与模拟器 (2)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
@@ -195,6 +195,7 @@
 
 - [**ViceBounce**](https://github.com/tek-95/ViceBounce) — 让侠盗猎车手罪恶都市跟随你的音乐节奏蹦迪
 - [**MobileGlues-release**](https://github.com/MobileGL-Dev/MobileGlues-release) — 帮助手机流畅运行我的世界Java版的渲染工具
+- [**gta-radio-player**](https://github.com/ShrikarT/gta-radio-player) — 在线播放所有侠盗猎车手电台音乐的娱乐播放器
 
 <span id="cat-18"></span>
 
