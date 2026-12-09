@@ -855,5 +855,14 @@
       "AI 开发工具"
     ],
     "summary": "监控各类编程工具消耗的 AI 额度与费用"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "name": "misterdownloadmanager",
+    "full_name": "anefzaoui/misterdownloadmanager",
+    "html_url": "https://github.com/anefzaoui/misterdownloadmanager",
+    "categories": [
+      "电脑实用神器"
+    ],
+    "summary": "一款全平台免费开源的高速文件下载管理工具"
   }
 }
