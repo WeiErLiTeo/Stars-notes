@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **96** 个项目
+> 自动同步于 GitHub Actions · 共收录 **98** 个项目
 
 ### 快速导航
 
@@ -13,13 +13,13 @@
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
 [XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (10)](#cat-7)<br><br>
 [福利与自动签到 (2)](#cat-8) &emsp;·&emsp; [壁纸与媒体提取 (3)](#cat-9)<br><br>
-[网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (7)](#cat-11)<br><br>
+[网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (8)](#cat-11)<br><br>
 [浏览器扩展 (6)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
 [移动开发工具 (5)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (3)](#cat-17)<br><br>
 [在线游戏与模拟器 (2)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
-[AI 视频创作系统 (1)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
+[AI 视频创作系统 (2)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
 [AI 开发工具 (7)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
 [微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
@@ -150,6 +150,7 @@
 - [**nous-branding**](https://github.com/ousiaresearch/nous-branding) — 为AI助手生成的视觉品牌标识与图形设计扩展技能
 - [**notebooklm-py**](https://github.com/teng-lin/notebooklm-py) — 通过Python和AI助手直接操作谷歌笔记本的非官方工具
 - [**skills**](https://github.com/anthropics/skills) — 为AI Agent提供可复用的官方技能扩展库
+- [**banana3-25d-parallax**](https://github.com/maobao-ai/banana3-25d-parallax) — 把单张平面图一键变成有立体感的动态短视频
 
 <span id="cat-12"></span>
 
@@ -230,6 +231,7 @@
 ## AI 视频创作系统
 
 - [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) — 把你的 AI 变成全能视频制作工作室的开源智能体系统。
+- [**flow-mcp**](https://github.com/GTAI-1/flow-mcp) — 通过电脑本地或AI助手调用Google会员额度来生成视频
 
 <span id="cat-23"></span>
 

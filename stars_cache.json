@@ -873,5 +873,23 @@
       "移动开发工具"
     ],
     "summary": "可以在安卓手机上直接打开和运行苹果应用"
+  },
+  "GTAI-1/flow-mcp": {
+    "name": "flow-mcp",
+    "full_name": "GTAI-1/flow-mcp",
+    "html_url": "https://github.com/GTAI-1/flow-mcp",
+    "categories": [
+      "AI 视频创作系统"
+    ],
+    "summary": "通过电脑本地或AI助手调用Google会员额度来生成视频"
+  },
+  "maobao-ai/banana3-25d-parallax": {
+    "name": "banana3-25d-parallax",
+    "full_name": "maobao-ai/banana3-25d-parallax",
+    "html_url": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "categories": [
+      "AI Skills"
+    ],
+    "summary": "把单张平面图一键变成有立体感的动态短视频"
   }
 }
