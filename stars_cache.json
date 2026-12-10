@@ -864,5 +864,14 @@
       "电脑实用神器"
     ],
     "summary": "一款全平台免费开源的高速文件下载管理工具"
+  },
+  "tiann/iDroid": {
+    "name": "iDroid",
+    "full_name": "tiann/iDroid",
+    "html_url": "https://github.com/tiann/iDroid",
+    "categories": [
+      "移动开发工具"
+    ],
+    "summary": "可以在安卓手机上直接打开和运行苹果应用"
   }
 }
