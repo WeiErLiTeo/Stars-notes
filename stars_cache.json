@@ -891,5 +891,14 @@
       "AI Skills"
     ],
     "summary": "把单张平面图一键变成有立体感的动态短视频"
+  },
+  "Elegying/X-UP": {
+    "name": "X-UP",
+    "full_name": "Elegying/X-UP",
+    "html_url": "https://github.com/Elegying/X-UP",
+    "categories": [
+      "XP 模块"
+    ],
+    "summary": "为推特提供视频手势控制、下载和本地翻译功能"
   }
 }

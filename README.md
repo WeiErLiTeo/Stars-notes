@@ -4,14 +4,14 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **98** 个项目
+> 自动同步于 GitHub Actions · 共收录 **99** 个项目
 
 ### 快速导航
 
 [电脑实用神器 (9)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
 [iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (8)](#cat-3)<br><br>
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
-[XP 模块 (3)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (10)](#cat-7)<br><br>
+[XP 模块 (4)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (10)](#cat-7)<br><br>
 [福利与自动签到 (2)](#cat-8) &emsp;·&emsp; [壁纸与媒体提取 (3)](#cat-9)<br><br>
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (8)](#cat-11)<br><br>
 [浏览器扩展 (6)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
@@ -100,6 +100,7 @@
 - [**one.dot.rex**](https://github.com/Xposed-Modules-Repo/one.dot.rex) — 针对 Twitter / X 客户端的 Xposed 净化与功能增强模块
 - [**arirang**](https://github.com/dddqmmx/arirang) — 限制应用隐私访问与敏感设备指纹追踪的 XP 模块
 - [**LuckyTool**](https://github.com/luckyzyx/LuckyTool) — 免费为OPPO手机系统扩展实用功能的插件
+- [**X-UP**](https://github.com/Elegying/X-UP) — 为推特提供视频手势控制、下载和本地翻译功能
 
 <span id="cat-7"></span>
 
