@@ -676,15 +676,6 @@
     ],
     "summary": "在安卓手机上使用你的 Hermes 智能助手"
   },
-  "blake-lucas/LightTouch": {
-    "name": "LightTouch",
-    "full_name": "blake-lucas/LightTouch",
-    "html_url": "https://github.com/blake-lucas/LightTouch",
-    "categories": [
-      "系统模拟器"
-    ],
-    "summary": "在电脑或安卓手机上模拟运行经典老版苹果系统"
-  },
   "gfydfhcf/wechat-ilink-muse-bridge": {
     "name": "wechat-ilink-muse-bridge",
     "full_name": "gfydfhcf/wechat-ilink-muse-bridge",
@@ -900,5 +891,14 @@
       "XP 模块"
     ],
     "summary": "为推特提供视频手势控制、下载和本地翻译功能"
+  },
+  "blake-lucas/Chestnut": {
+    "name": "Chestnut",
+    "full_name": "blake-lucas/Chestnut",
+    "html_url": "https://github.com/blake-lucas/Chestnut",
+    "categories": [
+      "苹果系统模拟器"
+    ],
+    "summary": "在多平台设备上模拟运行老版本苹果系统"
   }
 }

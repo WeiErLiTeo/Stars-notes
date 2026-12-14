@@ -21,10 +21,10 @@
 [跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
 [AI 视频创作系统 (2)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
 [AI 开发工具 (7)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
-[越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [系统模拟器 (1)](#cat-27)<br><br>
-[微信功能增强 (1)](#cat-28) &emsp;·&emsp; [漏洞利用工具 (1)](#cat-29)<br><br>
-[刷机与系统修补 (1)](#cat-30) &emsp;·&emsp; [系统底层增强 (2)](#cat-31)<br><br>
-[接口网关工具 (2)](#cat-32)
+[越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [微信功能增强 (1)](#cat-27)<br><br>
+[漏洞利用工具 (1)](#cat-28) &emsp;·&emsp; [刷机与系统修补 (1)](#cat-29)<br><br>
+[系统底层增强 (2)](#cat-30) &emsp;·&emsp; [接口网关工具 (2)](#cat-31)<br><br>
+[苹果系统模拟器 (1)](#cat-32)
 
 ---
 
@@ -267,41 +267,41 @@
 
 <span id="cat-27"></span>
 
-## 系统模拟器
-
-- [**LightTouch**](https://github.com/blake-lucas/LightTouch) — 在电脑或安卓手机上模拟运行经典老版苹果系统
-
-<span id="cat-28"></span>
-
 ## 微信功能增强
 
 - [**wechat-ilink-muse-bridge**](https://github.com/gfydfhcf/wechat-ilink-muse-bridge) — 通过技术手段将Meta的AI助手接入微信，实现自动回复与消息管理。
 
-<span id="cat-29"></span>
+<span id="cat-28"></span>
 
 ## 漏洞利用工具
 
 - [**GhostLock-MatePad11**](https://github.com/natsuu233/GhostLock-MatePad11) — 针对华为MatePad 11平板的系统安全漏洞利用工具
 
-<span id="cat-30"></span>
+<span id="cat-29"></span>
 
 ## 刷机与系统修补
 
 - [**ghostlock-pju110-4.19-ksu**](https://github.com/awjdxcy/ghostlock-pju110-4.19-ksu) — 针对特定型号手机的一键获取根权限工具
 
-<span id="cat-31"></span>
+<span id="cat-30"></span>
 
 ## 系统底层增强
 
 - [**OnyxZygisk**](https://github.com/OnyxZygisk/OnyxZygisk) — 通过底层注入技术，为安卓手机提供强大的系统功能扩展与模块管理支持。
 - [**LSPosed**](https://github.com/LSPosed/LSPosed) — 安卓手机系统底层增强和插件运行框架
 
-<span id="cat-32"></span>
+<span id="cat-31"></span>
 
 ## 接口网关工具
 
 - [**All-in**](https://github.com/xunianooo/All-in) — 在手机上统一管理和转发各类软件接口的工具
 - [**GGGateway**](https://github.com/GoldenglowMeow/GGGateway) — 在手机上本地转接谷歌AI服务的工具
+
+<span id="cat-32"></span>
+
+## 苹果系统模拟器
+
+- [**Chestnut**](https://github.com/blake-lucas/Chestnut) — 在多平台设备上模拟运行老版本苹果系统
 
 ---
 
