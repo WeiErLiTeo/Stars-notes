@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **99** 个项目
+> 自动同步于 GitHub Actions · 共收录 **100** 个项目
 
 ### 快速导航
 
@@ -24,7 +24,7 @@
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [微信功能增强 (1)](#cat-27)<br><br>
 [漏洞利用工具 (1)](#cat-28) &emsp;·&emsp; [刷机与系统修补 (1)](#cat-29)<br><br>
 [系统底层增强 (2)](#cat-30) &emsp;·&emsp; [接口网关工具 (2)](#cat-31)<br><br>
-[苹果系统模拟器 (1)](#cat-32)
+[苹果系统模拟器 (1)](#cat-32) &emsp;·&emsp; [物联网与硬件 (1)](#cat-33)
 
 ---
 
@@ -302,6 +302,12 @@
 ## 苹果系统模拟器
 
 - [**Chestnut**](https://github.com/blake-lucas/Chestnut) — 在多平台设备上模拟运行老版本苹果系统
+
+<span id="cat-33"></span>
+
+## 物联网与硬件
+
+- [**webasto-lora-remote-ctrl**](https://github.com/universam1/webasto-lora-remote-ctrl) — 基于LoRa无线技术的车载预热系统远程遥控器
 
 ---
 

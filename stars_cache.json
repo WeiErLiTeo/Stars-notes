@@ -900,5 +900,14 @@
       "苹果系统模拟器"
     ],
     "summary": "在多平台设备上模拟运行老版本苹果系统"
+  },
+  "universam1/webasto-lora-remote-ctrl": {
+    "name": "webasto-lora-remote-ctrl",
+    "full_name": "universam1/webasto-lora-remote-ctrl",
+    "html_url": "https://github.com/universam1/webasto-lora-remote-ctrl",
+    "categories": [
+      "物联网与硬件"
+    ],
+    "summary": "基于LoRa无线技术的车载预热系统远程遥控器"
   }
 }
