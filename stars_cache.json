@@ -909,5 +909,14 @@
       "物联网与硬件"
     ],
     "summary": "基于LoRa无线技术的车载预热系统远程遥控器"
+  },
+  "zzzteph/lockpick.fun": {
+    "name": "lockpick.fun",
+    "full_name": "zzzteph/lockpick.fun",
+    "html_url": "https://github.com/zzzteph/lockpick.fun",
+    "categories": [
+      "在线游戏与模拟器"
+    ],
+    "summary": "逼真的在线开锁模拟器，可直观看到内部构造。"
   }
 }
