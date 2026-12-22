@@ -315,7 +315,3 @@
 <p align="center">
   <img src="https://count.getloli.com/get/@WeiErLiTeo-stars-notes?theme=rule34" alt="Moe Counter" />
 </p>
-
-## 许可证
-
-本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 协议发布。
