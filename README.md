@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **103** 个项目
+> 自动同步于 GitHub Actions · 共收录 **102** 个项目
 
 ### 快速导航
 
@@ -18,9 +18,9 @@
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
 [移动开发工具 (5)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (3)](#cat-17)<br><br>
 [在线游戏与模拟器 (3)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
-[跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (2)](#cat-21)<br><br>
-[AI 视频创作系统 (2)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
-[AI 开发工具 (7)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
+[逆向工程工具 (2)](#cat-20) &emsp;·&emsp; [AI 视频创作系统 (2)](#cat-21)<br><br>
+[应用主题与美化 (1)](#cat-22) &emsp;·&emsp; [AI 开发工具 (7)](#cat-23)<br><br>
+[数据采集工具 (2)](#cat-24) &emsp;·&emsp; [跨端互联工具 (1)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [微信功能增强 (1)](#cat-27)<br><br>
 [漏洞利用工具 (1)](#cat-28) &emsp;·&emsp; [刷机与系统修补 (1)](#cat-29)<br><br>
 [系统底层增强 (2)](#cat-30) &emsp;·&emsp; [接口网关工具 (2)](#cat-31)<br><br>
@@ -218,32 +218,25 @@
 
 <span id="cat-20"></span>
 
-## 跨端互联工具
-
-- [**dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) — 用手机随时随地远程控制和操作你的电脑
-- [**nectarlink**](https://github.com/thtbee/nectarlink) — 实现安卓手机与电脑的无缝连接，支持文件传输与协同操作。
-
-<span id="cat-21"></span>
-
 ## 逆向工程工具
 
 - [**antigravity-android**](https://github.com/Yhoanes/antigravity-android) — 一款手机上的代码逆向分析与软件破解工具
 - [**usb-rea**](https://github.com/emirmrkaljevic/usb-rea) — 能自动分析USB外设的数据并生成可用驱动程序。
 
-<span id="cat-22"></span>
+<span id="cat-21"></span>
 
 ## AI 视频创作系统
 
 - [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) — 把你的 AI 变成全能视频制作工作室的开源智能体系统。
 - [**flow-mcp**](https://github.com/GTAI-1/flow-mcp) — 通过电脑本地或AI助手调用Google会员额度来生成视频
 
-<span id="cat-23"></span>
+<span id="cat-22"></span>
 
 ## 应用主题与美化
 
 - [**claude-theme-pinboard**](https://github.com/zjlgdx/claude-theme-pinboard) — 为Claude电脑和手机端打造的软木板风格主题
 
-<span id="cat-24"></span>
+<span id="cat-23"></span>
 
 ## AI 开发工具
 
@@ -255,12 +248,18 @@
 - [**AIStudio2API**](https://github.com/Mag1cFall/AIStudio2API) — 将谷歌AI平台网页端转换成通用的标准AI接口
 - [**token-monitor**](https://github.com/Javis603/token-monitor) — 监控各类编程工具消耗的 AI 额度与费用
 
-<span id="cat-25"></span>
+<span id="cat-24"></span>
 
 ## 数据采集工具
 
 - [**xianyu_spider**](https://github.com/superboyyy/xianyu_spider) — 自动搜索闲鱼商品并剔除重复信息的接口工具
 - [**coolapk-cli**](https://github.com/LIghtJUNction/coolapk-cli) — 用命令行浏览酷安内容并支持发布动态
+
+<span id="cat-25"></span>
+
+## 跨端互联工具
+
+- [**nectarlink**](https://github.com/thtbee/nectarlink) — 实现安卓手机与电脑的无缝连接，支持文件传输与协同操作。
 
 <span id="cat-26"></span>
 
