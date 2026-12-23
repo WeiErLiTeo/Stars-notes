@@ -927,5 +927,14 @@
       "免费域名资源"
     ],
     "summary": "提供免费域名申请服务和网站解析入门学习资料。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "name": "dsh-Go",
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "categories": [
+      "AI Agent 与工具"
+    ],
+    "summary": "把各种AI助手装进手机，还能用手机遥控电脑干活。"
   }
 }
