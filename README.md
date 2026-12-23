@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **101** 个项目
+> 自动同步于 GitHub Actions · 共收录 **102** 个项目
 
 ### 快速导航
 
@@ -18,7 +18,7 @@
 [美食与菜谱 (1)](#cat-14) &emsp;·&emsp; [车载应用开发 (1)](#cat-15)<br><br>
 [移动开发工具 (5)](#cat-16) &emsp;·&emsp; [游戏辅助与增强 (3)](#cat-17)<br><br>
 [在线游戏与模拟器 (3)](#cat-18) &emsp;·&emsp; [AI 模型管理工具 (1)](#cat-19)<br><br>
-[跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (1)](#cat-21)<br><br>
+[跨端互联工具 (2)](#cat-20) &emsp;·&emsp; [逆向工程工具 (2)](#cat-21)<br><br>
 [AI 视频创作系统 (2)](#cat-22) &emsp;·&emsp; [应用主题与美化 (1)](#cat-23)<br><br>
 [AI 开发工具 (7)](#cat-24) &emsp;·&emsp; [数据采集工具 (2)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [微信功能增强 (1)](#cat-27)<br><br>
@@ -227,6 +227,7 @@
 ## 逆向工程工具
 
 - [**antigravity-android**](https://github.com/Yhoanes/antigravity-android) — 一款手机上的代码逆向分析与软件破解工具
+- [**usb-rea**](https://github.com/emirmrkaljevic/usb-rea) — 能自动分析USB外设的数据并生成可用驱动程序。
 
 <span id="cat-22"></span>
 

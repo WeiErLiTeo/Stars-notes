@@ -918,5 +918,14 @@
       "在线游戏与模拟器"
     ],
     "summary": "逼真的在线开锁模拟器，可直观看到内部构造。"
+  },
+  "emirmrkaljevic/usb-rea": {
+    "name": "usb-rea",
+    "full_name": "emirmrkaljevic/usb-rea",
+    "html_url": "https://github.com/emirmrkaljevic/usb-rea",
+    "categories": [
+      "逆向工程工具"
+    ],
+    "summary": "能自动分析USB外设的数据并生成可用驱动程序。"
   }
 }
