@@ -927,5 +927,14 @@
       "逆向工程工具"
     ],
     "summary": "能自动分析USB外设的数据并生成可用驱动程序。"
+  },
+  "DigitalPlatDev/FreeDomain": {
+    "name": "FreeDomain",
+    "full_name": "DigitalPlatDev/FreeDomain",
+    "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
+    "categories": [
+      "免费域名资源"
+    ],
+    "summary": "提供免费域名申请服务和网站解析入门学习资料。"
   }
 }
