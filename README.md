@@ -4,14 +4,14 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **103** 个项目
+> 自动同步于 GitHub Actions · 共收录 **104** 个项目
 
 ### 快速导航
 
 [电脑实用神器 (9)](#cat-0) &emsp;·&emsp; [第三方 App (9)](#cat-1)<br><br>
 [iOS 插件 (4)](#cat-2) &emsp;·&emsp; [前端 UI 与动效 (8)](#cat-3)<br><br>
 [数据导出与搬家 (2)](#cat-4) &emsp;·&emsp; [实况照片 (3)](#cat-5)<br><br>
-[XP 模块 (4)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (11)](#cat-7)<br><br>
+[XP 模块 (4)](#cat-6) &emsp;·&emsp; [AI Agent 与工具 (12)](#cat-7)<br><br>
 [福利与自动签到 (2)](#cat-8) &emsp;·&emsp; [壁纸与媒体提取 (3)](#cat-9)<br><br>
 [网络与代理 (3)](#cat-10) &emsp;·&emsp; [AI Skills (8)](#cat-11)<br><br>
 [浏览器扩展 (6)](#cat-12) &emsp;·&emsp; [动画图片素材库 (2)](#cat-13)<br><br>
@@ -118,6 +118,7 @@
 - [**hermes-mobile**](https://github.com/Hy4ri/hermes-mobile) — 在安卓手机上使用你的 Hermes 智能助手
 - [**gemini-desktop-commander-mcp**](https://github.com/kuraneko1/gemini-desktop-commander-mcp) — 帮AI便捷连接并控制电脑桌面操作的配置工具
 - [**dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) — 把各种AI助手装进手机，还能用手机遥控电脑干活。
+- [**Octopus-SI-OS**](https://github.com/miuuyy/Octopus-SI-OS) — 能让AI智能体自我进化的操作系统架构
 
 <span id="cat-8"></span>
 

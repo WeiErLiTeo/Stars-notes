@@ -936,5 +936,14 @@
       "AI Agent 与工具"
     ],
     "summary": "把各种AI助手装进手机，还能用手机遥控电脑干活。"
+  },
+  "miuuyy/Octopus-SI-OS": {
+    "name": "Octopus-SI-OS",
+    "full_name": "miuuyy/Octopus-SI-OS",
+    "html_url": "https://github.com/miuuyy/Octopus-SI-OS",
+    "categories": [
+      "AI Agent 与工具"
+    ],
+    "summary": "能让AI智能体自我进化的操作系统架构"
   }
 }
