@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **107** 个项目
+> 自动同步于 GitHub Actions · 共收录 **108** 个项目
 
 ### 快速导航
 
@@ -25,7 +25,8 @@
 [漏洞利用工具 (1)](#cat-28) &emsp;·&emsp; [刷机与系统修补 (1)](#cat-29)<br><br>
 [系统底层增强 (3)](#cat-30) &emsp;·&emsp; [接口网关工具 (3)](#cat-31)<br><br>
 [苹果系统模拟器 (1)](#cat-32) &emsp;·&emsp; [物联网与硬件 (1)](#cat-33)<br><br>
-[免费域名资源 (1)](#cat-34) &emsp;·&emsp; [增强现实开发 (1)](#cat-35)
+[免费域名资源 (1)](#cat-34) &emsp;·&emsp; [增强现实开发 (1)](#cat-35)<br><br>
+[网络代理资源 (1)](#cat-36)
 
 ---
 
@@ -326,6 +327,12 @@
 ## 增强现实开发
 
 - [**aframe-image-targets-example**](https://github.com/8thwall/aframe-image-targets-example) — 基于网页的图像识别与增强现实技术演示示例项目。
+
+<span id="cat-36"></span>
+
+## 网络代理资源
+
+- [**free-home-line**](https://github.com/Jonnyhlkw/free-home-line) — 提供免费的家庭宽带网络出口节点，帮助用户实现低成本的网络连接与中转。
 
 ---
 

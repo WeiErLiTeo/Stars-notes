@@ -972,5 +972,14 @@
       "接口网关工具"
     ],
     "summary": "将谷歌Gemini网页版转化为兼容OpenAI标准的接口，方便在各类AI工具中使用。"
+  },
+  "Jonnyhlkw/free-home-line": {
+    "name": "free-home-line",
+    "full_name": "Jonnyhlkw/free-home-line",
+    "html_url": "https://github.com/Jonnyhlkw/free-home-line",
+    "categories": [
+      "网络代理资源"
+    ],
+    "summary": "提供免费的家庭宽带网络出口节点，帮助用户实现低成本的网络连接与中转。"
   }
 }
