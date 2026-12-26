@@ -4,7 +4,7 @@
 
 # <img src="./image/Star.gif" width="32" height="32" valign="middle" alt="Star" /> Star Notes
 
-> 自动同步于 GitHub Actions · 共收录 **104** 个项目
+> 自动同步于 GitHub Actions · 共收录 **107** 个项目
 
 ### 快速导航
 
@@ -23,9 +23,9 @@
 [数据采集工具 (2)](#cat-24) &emsp;·&emsp; [跨端互联工具 (1)](#cat-25)<br><br>
 [越狱资源合集 (1)](#cat-26) &emsp;·&emsp; [微信功能增强 (1)](#cat-27)<br><br>
 [漏洞利用工具 (1)](#cat-28) &emsp;·&emsp; [刷机与系统修补 (1)](#cat-29)<br><br>
-[系统底层增强 (2)](#cat-30) &emsp;·&emsp; [接口网关工具 (2)](#cat-31)<br><br>
+[系统底层增强 (3)](#cat-30) &emsp;·&emsp; [接口网关工具 (3)](#cat-31)<br><br>
 [苹果系统模拟器 (1)](#cat-32) &emsp;·&emsp; [物联网与硬件 (1)](#cat-33)<br><br>
-[免费域名资源 (1)](#cat-34)
+[免费域名资源 (1)](#cat-34) &emsp;·&emsp; [增强现实开发 (1)](#cat-35)
 
 ---
 
@@ -293,6 +293,7 @@
 
 - [**OnyxZygisk**](https://github.com/OnyxZygisk/OnyxZygisk) — 通过底层注入技术，为安卓手机提供强大的系统功能扩展与模块管理支持。
 - [**LSPosed**](https://github.com/LSPosed/LSPosed) — 安卓手机系统底层增强和插件运行框架
+- [**PocketNT**](https://github.com/everettjf/PocketNT) — 让安卓手机能够直接原生运行微软电脑软件
 
 <span id="cat-31"></span>
 
@@ -300,6 +301,7 @@
 
 - [**All-in**](https://github.com/xunianooo/All-in) — 在手机上统一管理和转发各类软件接口的工具
 - [**GGGateway**](https://github.com/GoldenglowMeow/GGGateway) — 在手机上本地转接谷歌AI服务的工具
+- [**gemini-web-bridge**](https://github.com/TKY-27/gemini-web-bridge) — 将谷歌Gemini网页版转化为兼容OpenAI标准的接口，方便在各类AI工具中使用。
 
 <span id="cat-32"></span>
 
@@ -318,6 +320,12 @@
 ## 免费域名资源
 
 - [**FreeDomain**](https://github.com/DigitalPlatDev/FreeDomain) — 提供免费域名申请服务和网站解析入门学习资料。
+
+<span id="cat-35"></span>
+
+## 增强现实开发
+
+- [**aframe-image-targets-example**](https://github.com/8thwall/aframe-image-targets-example) — 基于网页的图像识别与增强现实技术演示示例项目。
 
 ---
 

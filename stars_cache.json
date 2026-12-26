@@ -945,5 +945,32 @@
       "AI Agent 与工具"
     ],
     "summary": "能让AI智能体自我进化的操作系统架构"
+  },
+  "8thwall/aframe-image-targets-example": {
+    "name": "aframe-image-targets-example",
+    "full_name": "8thwall/aframe-image-targets-example",
+    "html_url": "https://github.com/8thwall/aframe-image-targets-example",
+    "categories": [
+      "增强现实开发"
+    ],
+    "summary": "基于网页的图像识别与增强现实技术演示示例项目。"
+  },
+  "everettjf/PocketNT": {
+    "name": "PocketNT",
+    "full_name": "everettjf/PocketNT",
+    "html_url": "https://github.com/everettjf/PocketNT",
+    "categories": [
+      "系统底层增强"
+    ],
+    "summary": "让安卓手机能够直接原生运行微软电脑软件"
+  },
+  "TKY-27/gemini-web-bridge": {
+    "name": "gemini-web-bridge",
+    "full_name": "TKY-27/gemini-web-bridge",
+    "html_url": "https://github.com/TKY-27/gemini-web-bridge",
+    "categories": [
+      "接口网关工具"
+    ],
+    "summary": "将谷歌Gemini网页版转化为兼容OpenAI标准的接口，方便在各类AI工具中使用。"
   }
 }
